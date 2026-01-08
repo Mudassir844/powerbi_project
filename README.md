@@ -1,5 +1,4 @@
-# powerbi_projects
-🛒 Super Store Sales Dashboard – Power BI
+#🛒 Super Store Sales Dashboard – Power BI
 Overview:
 An interactive Power BI dashboard designed to analyze and visualize global super store sales performance, enabling stakeholders to track revenue, profitability, and customer trends in real time.
 Key Features:
